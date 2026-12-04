@@ -59,21 +59,9 @@ I'm particularly interested in Computer Networking, System Administration, and I
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mampi0510&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mampi0510&layout=compact&theme=tokyonight&hide_border=true&langs_count=6)
-
-</div>
-
----
-
 ## 📬 Let's Connect
 
-[![GitHub Follow](https://img.shields.io/github/followers/Mampi0510?label=Follow&style=flat-square&logo=github)](https://github.com/Mampi0510)
+Feel free to reach out — I promise I'm responsive 
 
 ---
 
