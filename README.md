@@ -15,8 +15,6 @@
 
 I'm particularly interested in Computer Networking, System Administration, and IT Infrastructure, while also exploring software development and DevOps. I enjoy exploring and learning different technologies to improve my skills and spend most of my time testing new ways to make life easier.
 
-- 💻 Interested in Full-Stack Development
-- ⚙️ Exploring DevOps, Networking & System Administration
 - 🚀 Learning by breaking things and fixing them
 - 💡 One commit at a time
 
@@ -32,6 +30,7 @@ I'm particularly interested in Computer Networking, System Administration, and I
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 
 **Ecosystem & Tools**
 
