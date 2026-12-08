@@ -65,5 +65,5 @@ Feel free to reach out — I promise I'm responsive
 ---
 
 <div align="center">
-  <sub>1. Running on curiosity and trial.</sub>
+  <sub> Running on curiosity and trial.</sub>
 </div>
