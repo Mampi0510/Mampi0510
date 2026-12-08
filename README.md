@@ -2,7 +2,7 @@
 
 # Hello, I'm Mampi
 
-**CS Student · Full-Stack Developer · Networking & DevOps enthusiast**
+**CS Student**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Mampi0510-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Mampi0510)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mampi_Adana-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahay-mampiadana)
