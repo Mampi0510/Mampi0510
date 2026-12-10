@@ -39,8 +39,7 @@ I'm particularly interested in Computer Networking, System Administration, and I
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 
 **Database**
 
@@ -53,8 +52,9 @@ I'm particularly interested in Computer Networking, System Administration, and I
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![GNS3](https://img.shields.io/badge/GNS3-3B82F6?style=flat-square)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
-![Networking](https://img.shields.io/badge/Computer_Networking-0078D4?style=flat-square)
+[![SSH](https://img.shields.io/badge/SSH-222222?style=flat-square&logo=gnubash&logoColor=white)](https://www.openssh.com/)
+![Routing](https://img.shields.io/badge/Routing-607D8B?style=flat-square)
+![Firewall](https://img.shields.io/badge/Firewall-D32F2F?style=flat-square)
 
 ---
 
